@@ -127,7 +127,7 @@ Augmented-Multiple-Sclerosis-Brain-MRI-PNG-Flair-ImageMask-Dataset.zip</a>.
 <img src ="./projects/TensorFlowFlexUNet/Multiple-Sclerosis-Brain-MRI-Flair/Multiple-Sclerosis-Brain-MRI-Flair_Statistics.png" width="512" height="auto"><br>
 <br>
 
-As shown above, the number of images of train and valid datasets is not enough to use for a training set of our segmentation model.
+As shown above, the number of images of train and valid datasets is large enough to use for a training set of our segmentation model.
 <br>
 <br>
 <b>Train_images_sample</b><br>
